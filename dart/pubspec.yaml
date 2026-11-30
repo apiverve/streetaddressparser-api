@@ -1,0 +1,16 @@
+name: apiverve_streetaddressparser
+description: "Street Address Parser is an address parsing API that breaks raw US street addresses into structured location components. Pass any single-line address string to extract the building number, directional, street name, street type, unit, city, state abbreviation, and postal code. Set standardize=true to get the address type (street, PO box or intersection) free, and on paid plans the mailing-format delivery line, last line and ZIP+4."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/streetaddressparser?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/streetaddressparser-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
