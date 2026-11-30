@@ -1,6 +1,6 @@
 {
   "name": "@apiverve/streetaddressparser",
-  "version": "1.2.6",
+  "version": "1.2.7",
   "description": "Street Address Parser is an address parsing API that breaks raw US street addresses into structured location components. Pass any single-line address string to extract the building number, directional, street name, street type, unit, city, state abbreviation, and postal code. Set standardize=true to get the address type (street, PO box or intersection) free, and on paid plans the mailing-format delivery line, last line and ZIP+4.",
   "main": "index.js",
   "types": "index.d.ts",
@@ -41,7 +41,7 @@
     "dotenv": "^16.4.7"
   },
   "dependencies": {
-    "axios": "1.13.2",
+    "axios": "^1.21.1",
     "form-data": "^4.0.1"
   }
 }
